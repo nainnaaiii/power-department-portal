@@ -1,0 +1,36 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Power Department{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
+
+</head>
+
+<body>
+
+    {% include 'home/components/topbar.html' %}
+
+    {% include 'home/components/navbar.html' %}
+
+    <main>
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+    {% include 'home/components/footer.html' %}
+
+    <script src="{% static 'home/js/script.js' %}"></script>
+
+</body>
+
+</html>

@@ -1,27 +1,19 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
+{% extends 'home/base.html' %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-        Power Department Portal
-    </title>
+{% block title %}
+Home
+{% endblock %}
 
-    <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
-</head>
+{% block content %}
 
-<body>
+{% include 'home/components/hero.html' %}
 
-    <h1>
-        Power Department Portal
-    </h1>
-    <p>
-        Django is working successfully!
-    </p>
+{% include 'home/components/welcome.html' %}
 
-    <script src="{% static 'home/js/script.js' %}"></script>
-</body>
+{% include 'home/components/officials.html' %}
 
-</html>
+{% include 'home/components/notices.html' %}
+
+{% include 'home/components/quicklinks.html' %}
+
+{% endblock %}
