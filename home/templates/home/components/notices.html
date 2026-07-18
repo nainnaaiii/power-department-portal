@@ -1,15 +1,28 @@
 <section class="notices">
+    <div class="container">
 
-    <h2>Latest Notices</h2>
+        <h2>Latest Notices</h2>
 
-    <ul>
+        {% if notices %}
+        {% for notice in notices %}
 
-        <li>Notice 1</li>
+        <div class="notice-card">
 
-        <li>Notice 2</li>
+            <h3>{{ notice.title }}</h3>
 
-        <li>Notice 3</li>
+            <small>{{ notice.created_at }}</small>
 
-    </ul>
+            <p>{{ notice.description }}</p>
 
+        </div>
+
+        {% endfor %}
+
+        {% else %}
+
+        <p>No notices available.</p>
+
+        {% endif %}
+
+    </div>
 </section>

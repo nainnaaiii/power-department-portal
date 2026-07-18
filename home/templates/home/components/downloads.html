@@ -1,0 +1,23 @@
+<section class="downloads">
+    <div class="container">
+
+        <h2>Downloads</h2>
+
+        {% if downloads %}
+        {% for download in downloads %}
+
+        <div class="download-card">
+            <h3>{{ download.title }}</h3>
+
+            <a href="{{ download.file.url }}" target="_blank" class="btn">
+                Download
+            </a>
+        </div>
+
+        {% endfor %}
+        {% else %}
+        <p>No files available.</p>
+        {% endif %}
+
+    </div>
+</section>

@@ -1,33 +1,13 @@
-{% load static %}
-<header>
-
-    <div class="logo-section">
-
-        <img src="{% static 'home/images/logo.png' %}" alt="Logo">
-
-        <div class="title">
-
-            <h1>Department of Power</h1>
-
-            <p>Government of Sikkim</p>
-
-        </div>
-
-    </div>
-
-    <nav>
-
+<nav class="navbar">
+    <div class="container">
         <ul>
-
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About Us</a></li>
+            <li><a href="{% url 'services' %}">Citizen Services</a></li>
             <li><a href="#">Schemes</a></li>
             <li><a href="#">Notices</a></li>
             <li><a href="#">Downloads</a></li>
-            <li><a href="#">Contact</a></li>
-
+            <li><a href="{% url 'contact' %}">Contact</a></li>
         </ul>
-
-    </nav>
-
-</header>
+    </div>
+</nav>

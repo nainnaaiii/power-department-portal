@@ -1,35 +1,28 @@
 {% load static %}
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>{% block title %}Power Department{% endblock %}</title>
+    <title>Power Department Portal</title>
 
     <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
-
+    <link rel="stylesheet" href="{% static 'home/css/header.css' %}">
+    <link rel="stylesheet" href="{% static 'home/css/hero.css' %}">
+    <link rel="stylesheet" href="{% static 'home/css/responsive.css' %}">
 </head>
 
 <body>
 
     {% include 'home/components/topbar.html' %}
-
+    {% include 'home/components/header.html' %}
     {% include 'home/components/navbar.html' %}
 
-    <main>
-
-        {% block content %}
-        {% endblock %}
-
-    </main>
+    {% block content %}
+    {% endblock %}
 
     {% include 'home/components/footer.html' %}
-
-    <script src="{% static 'home/js/script.js' %}"></script>
 
 </body>
 

@@ -1,11 +1,31 @@
-<section class="quicklinks">
+<section class="quick-links">
+    <div class="container">
 
-    <h2>Quick Links</h2>
+        <h2>Quick Links</h2>
 
-    <button>Downloads</button>
+        <div class="links-grid">
 
-    <button>Tenders</button>
+            <a href="{% url 'services' %}" class="link-card">
+                💡
+                <h3>Citizen Services</h3>
+            </a>
 
-    <button>Contact</button>
+            <a href="{% url 'contact' %}" class="link-card">
+                📞
+                <h3>Contact Us</h3>
+            </a>
 
+            <a href="/admin/" class="link-card">
+                ⚙️
+                <h3>Admin Portal</h3>
+            </a>
+
+            <a href="{% url 'about' %}" class="link-card">
+                ℹ️
+                <h3>About Department</h3>
+            </a>
+
+        </div>
+
+    </div>
 </section>
