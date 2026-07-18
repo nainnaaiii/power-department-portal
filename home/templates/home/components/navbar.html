@@ -4,9 +4,9 @@
             <li><a href="{% url 'home' %}">Home</a></li>
             <li><a href="{% url 'about' %}">About Us</a></li>
             <li><a href="{% url 'services' %}">Citizen Services</a></li>
-            <li><a href="#">Schemes</a></li>
-            <li><a href="#">Notices</a></li>
-            <li><a href="#">Downloads</a></li>
+            <li><a href="{% url 'home' %}#schemes">Schemes</a></li>
+            <li><a href="{% url 'home' %}#notices">Notices</a></li>
+            <li><a href="{% url 'home' %}#downloads">Downloads</a></li>
             <li><a href="{% url 'contact' %}">Contact</a></li>
         </ul>
     </div>
